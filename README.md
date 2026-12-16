@@ -5,4 +5,6 @@ The source of the website is the private repo `profsaid/Design-QA` (see `server/
 
 - `qa-site/`: feature clips cut from "SG Design QA promo v6.mp4" (1280 x 640, H.264, no sound) and a still for each.
 
+- `mac/`: the Mac app installer, downloaded from qa.saeed.design/download/mac.
+
 Files are linked by commit, so changing a file means a new commit and a new link on the website.
