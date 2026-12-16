@@ -7,4 +7,6 @@ The source of the website is the private repo `profsaid/Design-QA` (see `server/
 
 - `mac/`: the Mac app installer, downloaded from qa.saeed.design/download/mac.
 
+- `windows/`: the Windows app installer, downloaded from qa.saeed.design/download/windows.
+
 Files are linked by commit, so changing a file means a new commit and a new link on the website.
